@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Task Tracker</h1>
+
+<div class="box">
+    <h2>Додати задачу</h2>
+
+    <input type="text" id="title" placeholder="Назва задачі">
+
+    <select id="priority">
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+    </select>
+
+    <select id="status">
+        <option value="todo">Очікує</option>
+        <option value="progress">У процесі</option>
+        <option value="done">Виконано</option>
+    </select>
+
+    <input type="date" id="date">
+
+    <button onclick="addTask()">Додати</button>
+</div>
+
+<div class="box">
+    <h2>Фільтрація</h2>
+
+    <button onclick="showAll()">Показати всі</button>
+    <button onclick="filterByPriority('high')">High</button>
+    <button onclick="filterByStatus('done')">Виконані</button>
+    <button onclick="showOverdue()">Прострочені</button>
+</div>
+
+<div class="box">
+    <h2>Список задач</h2>
+    <ul id="taskList"></ul>
+</div>
+
+<div class="box">
+    <h2>Статистика</h2>
+    <p id="stats"></p>
+</div>
+
+<div class="box">
+    <h2>Трансформації масивів</h2>
+    <pre id="arrayOutput"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
